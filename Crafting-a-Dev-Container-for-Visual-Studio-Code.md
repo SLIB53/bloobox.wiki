@@ -19,10 +19,7 @@ docker volume create devbox-example-workspace
 
 ## Step 2: Create the Docker Container
 
-Use `docker run` to create a Fedora container:
-
-The following command will create a Fedora container that will stay alive by using the `sleep infinity` as the root process. The `--volume` option is used to mount the `devbox-example-workspace` volume to the `/workspace` directory. The `--detach` option is used to run the container in the background.
-
+The following command will create a Fedora container that will stay alive by using the `sleep infinity` as the root process:
 
 ```sh
 docker run \
